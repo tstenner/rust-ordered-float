@@ -35,12 +35,12 @@ speedy     = { version = "0.8.3", optional = true, default-features = false }
 serde_test = "1.0"
 
 [features]
-default  = ["std"]
+default  = ["std", "rand", "randtest"]
 facet    = ["dep:facet"]
 std      = ["num-traits/std"]
 libm     = ["num-traits/libm"]
 serde    = ["dep:serde", "rand?/serde"]
-randtest = ["rand/std", "rand/std_rng"]
+randtest = ["rand/std", "rand/std_rng", "rand/thread_rng"]
 rkyv     = ["rkyv_32"]
 rkyv_16  = ["dep:rkyv", "rkyv?/size_16"]
 rkyv_32  = ["dep:rkyv", "rkyv?/size_32"]
